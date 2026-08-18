@@ -10,3 +10,4 @@ git remote set-url origin https://token@github.com/syedsameer7/devops-ai-powered
 8) add and commit
 9) git push
 10) verify changes in Github as I am doing right now
+11) successful changes seen in Github, now I am pushing it from Github to local
