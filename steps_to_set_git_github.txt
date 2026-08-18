@@ -1,0 +1,12 @@
+1) create a repo in Github
+2) clone it using git clone command
+git clone https_link
+3) cd into repo
+4) git remote -v - to check the origin of the repo
+5) go to developer settings and create a classic token under your profile settings, copy token and save it somewhere
+6) in cli, type this command
+git remote set-url origin https://token@github.com/syedsameer7/devops-ai-powered.git
+7) create a file in local
+8) add and commit
+9) git push
+10) verify changes in Github as I am doing right now
